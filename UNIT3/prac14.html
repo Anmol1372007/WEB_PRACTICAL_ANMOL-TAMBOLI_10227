@@ -1,0 +1,36 @@
+<html>
+ </head>
+ <body>
+
+<form onsubmit="return checkform()">
+
+Name:
+<input id="name"
+oninput="clearMsg()"><br><br>
+
+<p id="msg" style="color: red;"> </p>
+
+<button type="submit">Submit</button>
+
+</form>
+
+ <script>
+ function clearMsg(){
+document.getElementById("msg").innerHTML= "";
+ }
+function checkform(){
+let name=
+document.getElementById("name").value;
+
+if (name.length <3) {
+alert("Name must be 3 or more characters!");
+document.getElementById("msg"). InnerHTML = "Name too short.";
+return false;
+
+}
+alert("Form submitted!");
+return true;
+}
+</script> 
+</body>
+ </html

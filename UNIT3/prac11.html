@@ -1,0 +1,32 @@
+<html>
+<body>
+
+<h3>Easy Calculator</h3>
+
+<input type="number" id="n1">
+<input type="number" id="n2"><br><br>
+
+<button onclick="calc('+')">+</button>
+<button onclick="calc('-')">-</button>
+<button onclick="calc('*')">*</button>
+<button onclick="calc('/')">/</button>
+
+<p id="res"></p>
+
+<script>
+function calc(op) {
+  var a = Number(n1.value);
+  var b = Number(n2.value);
+  var r;
+
+  if(op=='+') r = a+b;
+  if(op=='-') r = a-b;
+  if(op=='*') r = a*b;
+  if(op=='/') r = a/b;
+
+  res.innerHTML = "Result = " + r;
+}
+</script>
+
+</body>
+</html>

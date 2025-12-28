@@ -1,0 +1,61 @@
+<html>
+
+<head>
+
+    <title>Registration Form</title>
+</head>
+
+<body>
+    <h2>Registration Form</h2>
+    <form>
+
+        <!-- Full Name -->
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br><br>
+
+        <!-- Email -->
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <!-- Date of Birth -->
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label><br>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label><br>
+
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label><br><br>
+
+        <!-- Preferred Contact Method -->
+        <label>Preferred Contact Method:</label><br>
+        <input type="checkbox" id="contactEmail" name="contact[]" value="Email">
+        <label for="contactEmail">Email</label><br>
+
+        <input type="checkbox" id="contactPhone" name="contact[]" value="Phone">
+        <label for="contactPhone">Phone</label><br>
+
+        <input type="checkbox" id="contactSMS" name="contact[]" value="SMS">
+        <label for="contactSMS">SMS</label><br><br>
+
+        <label for="Id" Select>Select ID</label><br>
+            <select id ="ID" name= "ID">
+           <Option value="Aadhar card">Aadhar card </Option>
+           <option value="PAN card">PAN Card</option>
+    </select><br>
+        <!-- Short Bio -->
+        <label for="bio">Short Bio:</label><br>
+        <textarea id="bio" name="bio" rows="4" cols="40"></textarea><br><br>
+
+        <!-- Submit -->
+        <input type="submit">
+
+    </form>
+</body>
+
+</html>

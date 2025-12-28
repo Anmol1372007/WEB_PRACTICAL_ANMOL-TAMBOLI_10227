@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Show Hide Example</title>
+
+  <style>
+    .box {
+      width: 200px;
+      padding: 20px;
+      background-color: lightblue;
+      margin-top: 10px;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .highlight {
+      background-color: orange;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<button onclick="showHide()">Show / Hide</button>
+<button onclick="toggleStyle()">Toggle Style</button>
+
+<div id="myBox" class="box">
+  This is a box
+</div>
+
+<script>
+  // Show or Hide element
+  function showHide() {
+    document.getElementById("myBox").classList.toggle("hidden");
+  }
+
+  // Toggle CSS class
+  function toggleStyle() {
+    document.getElementById("myBox").classList.toggle("highlight");
+  }
+</script>
+
+</body>
+</html>

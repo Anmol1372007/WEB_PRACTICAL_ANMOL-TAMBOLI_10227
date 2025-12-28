@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h3>Child Node Example</h3>
+
+<ul id="list">
+  <li>Apple</li>
+</ul>
+
+<button onclick="addItem()">Add</button>
+<button onclick="removeItem()">Remove</button>
+<button onclick="changeItem()">Modify</button>
+
+<script>
+  
+  function addItem() {
+    let li = document.createElement("li");
+    li.innerText = "Banana";
+    document.getElementById("list").appendChild(li);
+  }
+
+  
+  function removeItem() {
+    let list = document.getElementById("list");
+    if (list.lastChild) {
+      list.removeChild(list.lastChild);
+    }
+  }
+
+  
+  function changeItem() {
+    document.getElementById("list").firstElementChild.innerText = "Mango";
+  }
+</script>
+
+</body>
+</html>

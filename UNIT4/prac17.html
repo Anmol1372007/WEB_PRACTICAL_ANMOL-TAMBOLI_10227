@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="msg">Click the button</p>
+
+<button id="add">Add Event</button>
+<button id="remove">Remove Event</button>
+
+<script>
+  let msg = document.getElementById("msg");
+
+  function changeText() {
+    msg.innerText = "Button Clicked!";
+  }
+
+  // Add event
+  document.getElementById("add").addEventListener("click", function () {
+    document.getElementById("msg").addEventListener("click", changeText);
+  });
+
+  // Remove event
+  document.getElementById("remove").addEventListener("click", function () {
+    document.getElementById("msg").removeEventListener("click", changeText);
+  });
+</script>
+
+</body>
+</html>

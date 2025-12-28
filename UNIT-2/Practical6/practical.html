@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Responsive Page</title>
+    <style>
+    body {
+    font-family: Arial;
+    margin:  0;
+}
+.header {
+    background: plum ;
+    padding: 15px;
+    text-align: center;
+}
+.box{
+    background: rgb(103, 9, 170);
+    padding: 20px;
+    margin: 10px;
+}
+@media (min-width: 600px){
+    .content{
+        display: flex;
+    }
+    .box{
+        width: 50%
+    }
+}
+</style>
+</head>
+<body>
+
+    <div class="header">
+        <span>My Responsive page</span>
+    </div>
+
+    <div class="content">
+    <div class="box">Box1</div>
+    <div class="box">Box2</div>
+    </div>
+
+</body>
+</html> 

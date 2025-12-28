@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h3>Easy Function & Scope Example</h3>
+
+<script>
+    // User-defined function
+    function show() {
+
+        var a = 10;      // function scope
+        let b = 20;      // block scope
+        const c = 30;    // block scopes
+
+        document.write("Inside function<br>");
+        document.write("a = " + a + "<br>");
+        document.write("b = " + b + "<br>");
+        document.write("c = " + c + "<br>");
+    }
+
+    // Function call
+    show();
+
+    document.write("<br>Outside function not accessible her<br>");
+    // a, b, c not accessible here
+</script>
+
+</body>
+</html>

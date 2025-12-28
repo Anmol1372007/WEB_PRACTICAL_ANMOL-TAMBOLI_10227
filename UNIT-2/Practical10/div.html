@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  
+  <title>Div and Span Layout</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.container {
+  border-radius: 15px;
+  width: 90%;
+  margin: auto;
+}
+
+.content {
+  display: flex;
+  margin: 20px 0;
+}
+
+.sidebar {
+  border-radius: 10px;
+  width: 25%;
+  background: #eee;
+  padding: 15px;
+}
+
+.main {
+  border-radius: 10px;
+  width: 75%;
+  padding: 15px;
+}
+
+.highlight {
+  color: #e24a4a;
+  font-weight: bold;
+}
+    .header {
+    border-radius: 15px;
+    background: #4a90e2;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  .outer-box {
+    width: 95%;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  }
+</style>
+</head>
+<body style="background-color: plum;">
+
+  <div class="outer-box">
+
+  <div class="container">
+    <div class="header">Header Section</div>
+
+    <div class="content">
+      <div class="sidebar">Sidebar</div>
+      <div class="main">
+        <p>Inside this div we highlight a word using <span class="highlight">SPAN</span> element.</p>
+      </div>
+    </div>
+  </div>
+
+  </div>
+</body>
+</html>

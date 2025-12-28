@@ -1,0 +1,23 @@
+/* Page background image */
+body {
+  background-image: url("https://images.pexels.com/photos/414171/pexels-photo-414171.jpeg");
+  background-size: cover;
+  font-family: Arial, sans-serif;
+}
+
+/* Simple title */
+.title {
+  text-align: center;
+  color: white;
+  margin-top: 30px;
+}
+
+/* Box model example */
+.box {
+  background: white;      /* background color */
+  padding: 20px;          /* inside spacing */
+  margin: 40px auto;      /* outside spacing */
+  width: 300px;
+  border: 2px solid black; /* border */
+  border-radius: 8px;
+}

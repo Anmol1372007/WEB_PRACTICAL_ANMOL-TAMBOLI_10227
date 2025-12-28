@@ -1,0 +1,16 @@
+body {
+    font-family: Arial;
+    Padding: 10px;
+}
+.box{
+    background: lightcoral;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 20px;
+}
+@media (min-width: 600px){
+    .box {
+        display: inline-block;
+        width: 45%
+    }
+}
